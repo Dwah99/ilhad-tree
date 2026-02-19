@@ -1,0 +1,29 @@
+{
+  "Atheism": "الإلحاد",
+  "Spiritual": "روحي",
+  "Materialistic": "مادي",
+  "Esoteric": "باطني",
+  "Existential": "وجودي",
+  "Extras": "إضافات",
+  "Arguments": "شبهات",
+  "Faith": "اليقين",
+  "Obsessive-Compulsive Disorder (OCD)": "الوسواس",
+  "controls": {
+    "title": "Controls:",
+    "zoom": "Zoom:",
+    "desktop": {
+      "zoom_scroll": "Ctrl/Cmd + Scroll: Zoom",
+      "space_drag": "Space + Drag: Pan",
+      "click_node": "Click node: Show ID",
+      "hover": "Hover: Highlight node/edge"
+    },
+    "mobile": {
+      "pinch": "Pinch: Zoom",
+      "drag": "Single finger drag: Pan",
+      "tap": "Tap node: Show ID"
+    },
+    "zoom_in": "+",
+    "zoom_out": "−",
+    "zoom_reset": "Reset"
+  }
+}

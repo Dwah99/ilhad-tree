@@ -1,0 +1,33 @@
+{
+  "root": "Root Node",
+  "node1": "Branch 1",
+  "node1-1": "Leaf 1.1",
+  "node1-2": "Leaf 1.2",
+  "node1-2-1": "Deep Leaf 1.2.1",
+  "node2": "Branch 2",
+  "node2-1": "Leaf 2.1",
+  "node2-2": "Leaf 2.2",
+  "node2-3": "Leaf 2.3",
+  "node3": "Branch 3",
+  "node3-1": "Leaf 3.1",
+  "node3-1-1": "Deep Leaf 3.1.1",
+  "node3-1-2": "Deep Leaf 3.1.2",
+  "controls": {
+    "title": "Controls:",
+    "zoom": "Zoom:",
+    "desktop": {
+      "zoom_scroll": "Ctrl/Cmd + Scroll: Zoom",
+      "space_drag": "Space + Drag: Pan",
+      "click_node": "Click node: Show ID",
+      "hover": "Hover: Highlight node/edge"
+    },
+    "mobile": {
+      "pinch": "Pinch: Zoom",
+      "drag": "Single finger drag: Pan",
+      "tap": "Tap node: Show ID"
+    },
+    "zoom_in": "+",
+    "zoom_out": "−",
+    "zoom_reset": "Reset"
+  }
+}

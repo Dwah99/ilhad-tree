@@ -1,0 +1,105 @@
+{
+  "id": "root",
+  "name": "Atheism",
+  "color": "#ea4335",
+  "url": "https://www.youtube.com/watch?v=axvmu9luwTE",
+  "children": [
+    {
+      "id": "spiritual",
+      "name": "Spiritual",
+      "url": "https://www.youtube.com/watch?v=1j-ab_W1LpA",
+      "children": [
+        {
+          "id": "divination",
+          "name": "Divination",
+          "children": [
+            { "id": "fortune", "name": "Fortune Telling", "children": [] },
+            {
+              "id": "tarot",
+              "name": "Tarot Cards",
+              "url": "https://www.youtube.com/watch?v=uFjTCg6talQ",
+              "children": []
+            },
+            { "id": "astrology", "name": "Astrology", "children": [] }
+          ]
+        },
+        {
+          "id": "energy",
+          "name": "Energy",
+          "children": [
+            { "id": "negative", "name": "Negative Energy", "children": [] },
+            { "id": "yoga", "name": "Yoga", "children": [] },
+            { "id": "meditation", "name": "Meditation", "children": [] },
+            { "id": "access-bars", "name": "Access Bars", "children": [] },
+            { "id": "subliminal", "name": "Subliminal", "children": [] },
+            { "id": "subliminal", "name": "Subliminal", "children": [] },
+            { "id": "twin", "name": "Twin Flame", "children": [] }
+          ]
+        },
+        {
+          "id": "magic",
+          "name": "Magic",
+          "children": [
+            { "id": "repetition", "name": "Repetition", "children": [] },
+            { "id": "numbers", "name": "Numbers", "children": [] },
+            { "id": "seals", "name": "Seals", "children": [] },
+            { "id": "telepathy", "name": "Telepathy", "children": [] }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "materialistic",
+      "name": "Materialistic",
+      "children": [
+        { "id": "universe", "name": "Start of the Universe", "children": [] },
+        { "id": "evolution", "name": "Evolution", "children": [] },
+        { "id": "free-will", "name": "Free Will", "children": [] }
+      ]
+    },
+    {
+      "id": "extras",
+      "name": "Extras",
+      "color": "#fbbc04",
+      "children": [
+        { "id": "arguments", "name": "Arguments", "children": [] },
+        { "id": "faith", "name": "Faith", "children": [] },
+        {
+          "id": "ocd",
+          "name": "Obsessive-Compulsive Disorder (OCD)",
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": "esoteric",
+      "name": "Esoteric",
+      "children": [
+        { "id": "hermeneutic", "name": "Hermeneutic", "children": [] }
+      ]
+    },
+    {
+      "id": "existential",
+      "name": "Existential",
+      "children": [
+        { "id": "feminism", "name": "Feminism", "children": [] },
+        {
+          "id": "abrahamic-religion",
+          "name": "Abrahamic-Religion",
+          "children": []
+        },
+        { "id": "secularism", "name": "Secularism", "children": [] },
+        { "id": "humanism", "name": "Humanism", "children": [] },
+        {
+          "id": "normalization",
+          "name": "Normalization",
+          "children": [
+            { "id": "homosexuality", "name": "Homosexuality", "children": [] },
+            { "id": "cohabitation", "name": "Cohabitation", "children": [] },
+            { "id": "gender-agendas", "name": "Gender Agendas", "children": [] }
+          ]
+        }
+      ]
+    }
+  ]
+}

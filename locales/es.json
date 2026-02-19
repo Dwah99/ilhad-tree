@@ -1,0 +1,33 @@
+{
+  "root": "Nodo Raíz",
+  "node1": "Rama 1",
+  "node1-1": "Hoja 1.1",
+  "node1-2": "Hoja 1.2",
+  "node1-2-1": "Hoja Profunda 1.2.1",
+  "node2": "Rama 2",
+  "node2-1": "Hoja 2.1",
+  "node2-2": "Hoja 2.2",
+  "node2-3": "Hoja 2.3",
+  "node3": "Rama 3",
+  "node3-1": "Hoja 3.1",
+  "node3-1-1": "Hoja Profunda 3.1.1",
+  "node3-1-2": "Hoja Profunda 3.1.2",
+  "controls": {
+    "title": "Controles:",
+    "zoom": "Zoom:",
+    "desktop": {
+      "zoom_scroll": "Ctrl/Cmd + Rueda: Zoom",
+      "space_drag": "Espacio + Arrastrar: Desplazar",
+      "click_node": "Clic en nodo: Mostrar ID",
+      "hover": "Pasar cursor: Resaltar nodo/borde"
+    },
+    "mobile": {
+      "pinch": "Pellizcar: Zoom",
+      "drag": "Arrastrar un dedo: Desplazar",
+      "tap": "Tocar nodo: Mostrar ID"
+    },
+    "zoom_in": "+",
+    "zoom_out": "−",
+    "zoom_reset": "Restablecer"
+  }
+}

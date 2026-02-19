@@ -1,0 +1,33 @@
+{
+  "root": "Nœud Racine",
+  "node1": "Branche 1",
+  "node1-1": "Feuille 1.1",
+  "node1-2": "Feuille 1.2",
+  "node1-2-1": "Feuille Profonde 1.2.1",
+  "node2": "Branche 2",
+  "node2-1": "Feuille 2.1",
+  "node2-2": "Feuille 2.2",
+  "node2-3": "Feuille 2.3",
+  "node3": "Branche 3",
+  "node3-1": "Feuille 3.1",
+  "node3-1-1": "Feuille Profonde 3.1.1",
+  "node3-1-2": "Feuille Profonde 3.1.2",
+  "controls": {
+    "title": "Contrôles:",
+    "zoom": "Zoom:",
+    "desktop": {
+      "zoom_scroll": "Ctrl/Cmd + Molette: Zoom",
+      "space_drag": "Espace + Glisser: Déplacer",
+      "click_node": "Clic sur nœud: Afficher ID",
+      "hover": "Survol: Surligner nœud/bord"
+    },
+    "mobile": {
+      "pinch": "Pincer: Zoom",
+      "drag": "Glisser un doigt: Déplacer",
+      "tap": "Toucher nœud: Afficher ID"
+    },
+    "zoom_in": "+",
+    "zoom_out": "−",
+    "zoom_reset": "Réinitialiser"
+  }
+}
